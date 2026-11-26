@@ -153,7 +153,6 @@ For complete architecture walkthroughs, proxy strategies, and data modeling guid
 - 📝 **Hashnode**: [Extracting FotMob Match Data: Lineups, xG, Player Ratings, and Match Events](https://armanhosen.hashnode.dev/extracting-fotmob-match-data-lineups-xg-player-ratings-and-match-events-into-json)
 - 📝 **DEV.to**: [How to Turn FotMob Matches into Clean JSON: Lineups, Per-Player Stats, Events Timeline & xG](https://dev.to/arman_007/how-to-turn-fotmob-matches-into-clean-json-lineups-per-player-stats-events-timeline-xg-4lln)
 - 📝 **Substack**: [Extracting FotMob Match Data into JSON](https://armanhosen.substack.com/p/extracting-fotmob-match-data-lineups)
-- 🐦 **X (Twitter)**: [Technical Thread Breakdown on #FootballData](https://x.com/armanirfan007/status/2097027820597969115)
 
 ---
 
